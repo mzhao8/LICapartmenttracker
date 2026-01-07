@@ -252,12 +252,15 @@ export function MapView({
         );
       }
 
-      // Rail lines
+      // Rail lines (filter to above-ground only - exclude tunnels)
       if (layerVisibility.railLines && dataLayers.railLines) {
+        const aboveGroundRails = dataLayers.railLines.filter(
+          (rail: GeoFeature) => rail.properties?.tunnel !== 'yes'
+        );
         layers.push(
           new PathLayer({
             id: 'rail-lines',
-            data: dataLayers.railLines,
+            data: aboveGroundRails,
             pickable: false,
             widthScale: 20,
             widthMinPixels: 2,
