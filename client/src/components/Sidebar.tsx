@@ -21,6 +21,7 @@ interface SidebarProps {
   onResolutionChange: (resolution: number) => void;
   onAutoUpdateChange: (enabled: boolean) => void;
   onCompute: () => void;
+  isMobile?: boolean;
 }
 
 export function Sidebar({
@@ -35,10 +36,11 @@ export function Sidebar({
   onResolutionChange,
   onAutoUpdateChange,
   onCompute,
+  isMobile = false,
 }: SidebarProps) {
   return (
     <div 
-      className="w-80 bg-sidebar border-r border-sidebar-border flex flex-col h-full"
+      className={`bg-sidebar flex flex-col h-full ${isMobile ? 'w-full' : 'w-80 border-r border-sidebar-border'}`}
       data-testid="sidebar"
     >
       <div className="h-16 px-4 flex items-center gap-3 border-b border-sidebar-border shrink-0">

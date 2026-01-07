@@ -1,4 +1,4 @@
-import { useEffect, useCallback, useMemo } from 'react';
+import { useState, useEffect, useCallback } from 'react';
 import { useQuery, useMutation } from '@tanstack/react-query';
 import { useMapState } from '@/hooks/useMapState';
 import { useTheme } from '@/hooks/useTheme';
@@ -9,10 +9,17 @@ import { apiRequest, queryClient } from '@/lib/queryClient';
 import type { ComputeScoreResponse, GeoFeature } from '@shared/schema';
 import { useToast } from '@/hooks/use-toast';
 import { useDebounce } from '@/hooks/useDebounce';
+import { useIsMobile } from '@/hooks/use-mobile';
+import { Button } from '@/components/ui/button';
+import { Drawer, DrawerContent, DrawerTrigger } from '@/components/ui/drawer';
+import { Settings2 } from 'lucide-react';
 
 export default function Home() {
   const { toast } = useToast();
   const { theme } = useTheme();
+  const isMobile = useIsMobile();
+  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  
   const {
     conditions,
     resolution,
@@ -69,6 +76,10 @@ export default function Home() {
         title: 'Scores computed',
         description: `Generated ${data.cells.length} hexagon cells`,
       });
+      // Close mobile menu after successful compute
+      if (isMobile) {
+        setMobileMenuOpen(false);
+      }
     },
     onError: (error) => {
       toast({
@@ -104,24 +115,51 @@ export default function Home() {
     computeMutation.mutate();
   }, [computeMutation]);
 
+  const sidebarContent = (
+    <Sidebar
+      conditions={conditions}
+      resolution={resolution}
+      autoUpdate={autoUpdate}
+      isComputing={isComputing}
+      cells={cells}
+      onUpdateCondition={updateCondition}
+      onUpdateParameter={updateConditionParameter}
+      onApplyPreset={applyPreset}
+      onResolutionChange={setResolution}
+      onAutoUpdateChange={setAutoUpdate}
+      onCompute={handleCompute}
+      isMobile={isMobile}
+    />
+  );
+
   return (
     <div className="flex h-screen w-full" data-testid="home-page">
-      <Sidebar
-        conditions={conditions}
-        resolution={resolution}
-        autoUpdate={autoUpdate}
-        isComputing={isComputing}
-        cells={cells}
-        onUpdateCondition={updateCondition}
-        onUpdateParameter={updateConditionParameter}
-        onApplyPreset={applyPreset}
-        onResolutionChange={setResolution}
-        onAutoUpdateChange={setAutoUpdate}
-        onCompute={handleCompute}
-      />
+      {/* Desktop sidebar */}
+      {!isMobile && sidebarContent}
       
       <div className="flex-1 flex flex-col relative">
-        <div className="absolute top-4 left-4 z-10">
+        {/* Top controls */}
+        <div className="absolute top-4 left-4 z-10 flex items-center gap-2">
+          {/* Mobile menu button */}
+          {isMobile && (
+            <Drawer open={mobileMenuOpen} onOpenChange={setMobileMenuOpen}>
+              <DrawerTrigger asChild>
+                <Button 
+                  size="icon" 
+                  variant="secondary"
+                  className="shadow-lg"
+                  data-testid="button-mobile-menu"
+                >
+                  <Settings2 className="w-5 h-5" />
+                </Button>
+              </DrawerTrigger>
+              <DrawerContent className="max-h-[85vh]">
+                <div className="overflow-y-auto max-h-[calc(85vh-2rem)]">
+                  {sidebarContent}
+                </div>
+              </DrawerContent>
+            </Drawer>
+          )}
           <ThemeToggle />
         </div>
         
