@@ -372,7 +372,7 @@ export function MapView({
   if (mapError) {
     return (
       <div 
-        className="relative flex-1 h-full flex items-center justify-center bg-muted/50" 
+        className="relative flex-1 w-full h-full min-h-[300px] flex items-center justify-center bg-muted/50" 
         data-testid="map-container"
       >
         <Card className="max-w-md mx-4 p-6 text-center">
@@ -394,11 +394,11 @@ export function MapView({
 
   return (
     <div 
-      className="relative flex-1 h-full" 
+      className="relative flex-1 w-full h-full min-h-[300px]" 
       onMouseMove={handleMouseMove}
       data-testid="map-container"
     >
-      <div ref={mapContainerRef} className="absolute inset-0" />
+      <div ref={mapContainerRef} className="absolute inset-0 w-full h-full" />
       
       <LayerControls 
         visibility={layerVisibility} 

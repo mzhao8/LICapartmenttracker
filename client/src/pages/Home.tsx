@@ -133,11 +133,11 @@ export default function Home() {
   );
 
   return (
-    <div className="flex h-screen w-full" data-testid="home-page">
+    <div className="flex h-screen w-full overflow-hidden" data-testid="home-page">
       {/* Desktop sidebar */}
       {!isMobile && sidebarContent}
       
-      <div className="flex-1 flex flex-col relative">
+      <div className="flex-1 flex flex-col relative min-h-0 min-w-0">
         {/* Top controls */}
         <div className="absolute top-4 left-4 z-10 flex items-center gap-2">
           {/* Mobile menu button */}
