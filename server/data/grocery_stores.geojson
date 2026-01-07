@@ -1,0 +1,1861 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9206147,
+          40.7416632
+        ]
+      },
+      "properties": {
+        "name": "Green Valley Marketplace Sunnyside",
+        "type": "supermarket",
+        "brand": "",
+        "id": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9545749,
+          40.7307676
+        ]
+      },
+      "properties": {
+        "name": "Market on Kent",
+        "type": "supermarket",
+        "brand": "",
+        "id": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9563514,
+          40.7455301
+        ]
+      },
+      "properties": {
+        "name": "Food Cellar & Co Market",
+        "type": "supermarket",
+        "brand": "",
+        "id": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.931949,
+          40.744355
+        ]
+      },
+      "properties": {
+        "name": "Grocery Store",
+        "type": "convenience",
+        "brand": "",
+        "id": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.928454,
+          40.743595
+        ]
+      },
+      "properties": {
+        "name": "AmeriStore",
+        "type": "convenience",
+        "brand": "",
+        "id": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9299366,
+          40.7568311
+        ]
+      },
+      "properties": {
+        "name": "Key Food",
+        "type": "supermarket",
+        "brand": "Key Food",
+        "id": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9510367,
+          40.7302643
+        ]
+      },
+      "properties": {
+        "name": "Key Food",
+        "type": "supermarket",
+        "brand": "Key Food",
+        "id": 6
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9547275,
+          40.73193
+        ]
+      },
+      "properties": {
+        "name": "C-Town",
+        "type": "supermarket",
+        "brand": "C-Town Supermarkets",
+        "id": 7
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9544694,
+          40.7324308
+        ]
+      },
+      "properties": {
+        "name": "Fresh Market Gourmet Deli",
+        "type": "convenience",
+        "brand": "",
+        "id": 8
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9232395,
+          40.7405051
+        ]
+      },
+      "properties": {
+        "name": "Superfresh",
+        "type": "supermarket",
+        "brand": "",
+        "id": 9
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9583282,
+          40.7352584
+        ]
+      },
+      "properties": {
+        "name": "Jose Deli Grocery",
+        "type": "convenience",
+        "brand": "",
+        "id": 10
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9363695,
+          40.7348514
+        ]
+      },
+      "properties": {
+        "name": "Sparta Deli",
+        "type": "convenience",
+        "brand": "",
+        "id": 11
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9493954,
+          40.7307853
+        ]
+      },
+      "properties": {
+        "name": "Point View Deli",
+        "type": "convenience",
+        "brand": "",
+        "id": 12
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9525202,
+          40.7335426
+        ]
+      },
+      "properties": {
+        "name": "Gulf Express",
+        "type": "convenience",
+        "brand": "Gulf Express",
+        "id": 13
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9227909,
+          40.7404241
+        ]
+      },
+      "properties": {
+        "name": "El Molino Carniceria",
+        "type": "convenience",
+        "brand": "",
+        "id": 14
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.920491,
+          40.739558
+        ]
+      },
+      "properties": {
+        "name": "Bombom Grocery",
+        "type": "convenience",
+        "brand": "",
+        "id": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9264154,
+          40.7418804
+        ]
+      },
+      "properties": {
+        "name": "Nube De Jesus Grocery #2",
+        "type": "convenience",
+        "brand": "",
+        "id": 16
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9257478,
+          40.7420505
+        ]
+      },
+      "properties": {
+        "name": "Stars Deli Grocery",
+        "type": "convenience",
+        "brand": "",
+        "id": 17
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9253981,
+          40.7436549
+        ]
+      },
+      "properties": {
+        "name": "La Guardia Gourmet Deli",
+        "type": "convenience",
+        "brand": "",
+        "id": 18
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9252869,
+          40.7401134
+        ]
+      },
+      "properties": {
+        "name": "Love Deli Grocery",
+        "type": "convenience",
+        "brand": "",
+        "id": 19
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9201304,
+          40.7415962
+        ]
+      },
+      "properties": {
+        "name": "Aakar Convenience",
+        "type": "convenience",
+        "brand": "",
+        "id": 20
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9206403,
+          40.7436823
+        ]
+      },
+      "properties": {
+        "name": "Bite & Butter",
+        "type": "convenience",
+        "brand": "",
+        "id": 21
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9204706,
+          40.7450262
+        ]
+      },
+      "properties": {
+        "name": "The Spot Café",
+        "type": "convenience",
+        "brand": "",
+        "id": 22
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9239756,
+          40.7440731
+        ]
+      },
+      "properties": {
+        "name": "Viraj Mart",
+        "type": "convenience",
+        "brand": "",
+        "id": 23
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9241153,
+          40.7456989
+        ]
+      },
+      "properties": {
+        "name": "Always Sunny Grocery",
+        "type": "convenience",
+        "brand": "",
+        "id": 24
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.920315,
+          40.7544589
+        ]
+      },
+      "properties": {
+        "name": "DS Mini Food Mart",
+        "type": "convenience",
+        "brand": "",
+        "id": 25
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.926108,
+          40.756816
+        ]
+      },
+      "properties": {
+        "name": "Grocery Store",
+        "type": "convenience",
+        "brand": "",
+        "id": 26
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9200119,
+          40.7561392
+        ]
+      },
+      "properties": {
+        "name": "Convenience Inc",
+        "type": "convenience",
+        "brand": "",
+        "id": 27
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9247843,
+          40.7583713
+        ]
+      },
+      "properties": {
+        "name": "Saint-James Deli",
+        "type": "convenience",
+        "brand": "",
+        "id": 28
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.931314,
+          40.757181
+        ]
+      },
+      "properties": {
+        "name": "Jonaki",
+        "type": "convenience",
+        "brand": "",
+        "id": 29
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.93093,
+          40.757001
+        ]
+      },
+      "properties": {
+        "name": "Astoria Fish and Meat Market",
+        "type": "convenience",
+        "brand": "",
+        "id": 30
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9307714,
+          40.7569271
+        ]
+      },
+      "properties": {
+        "name": "BBD Deli & Grocery",
+        "type": "convenience",
+        "brand": "",
+        "id": 31
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9350039,
+          40.7589063
+        ]
+      },
+      "properties": {
+        "name": "242 Deli & Grocery",
+        "type": "convenience",
+        "brand": "",
+        "id": 32
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9352919,
+          40.754076
+        ]
+      },
+      "properties": {
+        "name": "Empire City Gourmet Deli",
+        "type": "convenience",
+        "brand": "",
+        "id": 33
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9282495,
+          40.7560342
+        ]
+      },
+      "properties": {
+        "name": "Rio Market Inc",
+        "type": "convenience",
+        "brand": "",
+        "id": 34
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9354641,
+          40.7590707
+        ]
+      },
+      "properties": {
+        "name": "Trade Fair",
+        "type": "supermarket",
+        "brand": "",
+        "id": 35
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9248323,
+          40.7583813
+        ]
+      },
+      "properties": {
+        "name": "Grocery Store",
+        "type": "convenience",
+        "brand": "",
+        "id": 36
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9309411,
+          40.7572771
+        ]
+      },
+      "properties": {
+        "name": "Bonoful Grocery",
+        "type": "supermarket",
+        "brand": "",
+        "id": 37
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9474667,
+          40.7482831
+        ]
+      },
+      "properties": {
+        "name": "Meera Deli",
+        "type": "convenience",
+        "brand": "",
+        "id": 38
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.92082,
+          40.759703
+        ]
+      },
+      "properties": {
+        "name": "Bud n' Budder",
+        "type": "convenience",
+        "brand": "",
+        "id": 39
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.922112,
+          40.7394897
+        ]
+      },
+      "properties": {
+        "name": "Celtic Deli",
+        "type": "convenience",
+        "brand": "",
+        "id": 40
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9582566,
+          40.7433981
+        ]
+      },
+      "properties": {
+        "name": "Urban market",
+        "type": "supermarket",
+        "brand": "",
+        "id": 41
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9510083,
+          40.7437208
+        ]
+      },
+      "properties": {
+        "name": "Natural Frontier Market",
+        "type": "supermarket",
+        "brand": "",
+        "id": 42
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9533362,
+          40.7444616
+        ]
+      },
+      "properties": {
+        "name": "Yee's Vernon Market",
+        "type": "supermarket",
+        "brand": "",
+        "id": 43
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9410043,
+          40.7389122
+        ]
+      },
+      "properties": {
+        "name": "Spark's Deli",
+        "type": "convenience",
+        "brand": "",
+        "id": 44
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9519306,
+          40.7305132
+        ]
+      },
+      "properties": {
+        "name": "Kimchee Market",
+        "type": "convenience",
+        "brand": "",
+        "id": 45
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.954457,
+          40.7303223
+        ]
+      },
+      "properties": {
+        "name": "Grillpoint Deli",
+        "type": "convenience",
+        "brand": "",
+        "id": 46
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9370663,
+          40.7345186
+        ]
+      },
+      "properties": {
+        "name": "Green Point Deli",
+        "type": "convenience",
+        "brand": "",
+        "id": 47
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9352705,
+          40.7360706
+        ]
+      },
+      "properties": {
+        "name": "Blissville Deli and Grocery",
+        "type": "convenience",
+        "brand": "",
+        "id": 48
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9366946,
+          40.7360637
+        ]
+      },
+      "properties": {
+        "name": "Van Dam Deli",
+        "type": "convenience",
+        "brand": "",
+        "id": 49
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9516484,
+          40.7317599
+        ]
+      },
+      "properties": {
+        "name": "Grocery Store",
+        "type": "convenience",
+        "brand": "",
+        "id": 50
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9397272,
+          40.7488008
+        ]
+      },
+      "properties": {
+        "name": "Koufuku Mart",
+        "type": "supermarket",
+        "brand": "",
+        "id": 51
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9474012,
+          40.7474248
+        ]
+      },
+      "properties": {
+        "name": "LIC Gourmet Deli",
+        "type": "convenience",
+        "brand": "",
+        "id": 52
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9549475,
+          40.735278
+        ]
+      },
+      "properties": {
+        "name": "1068 Mini Market Deli Grocery",
+        "type": "convenience",
+        "brand": "",
+        "id": 53
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9519263,
+          40.7331904
+        ]
+      },
+      "properties": {
+        "name": "A&M Gourmet",
+        "type": "convenience",
+        "brand": "",
+        "id": 54
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.952038,
+          40.7339099
+        ]
+      },
+      "properties": {
+        "name": "McGreenland Deli & Grill",
+        "type": "convenience",
+        "brand": "",
+        "id": 55
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.957997,
+          40.7313931
+        ]
+      },
+      "properties": {
+        "name": "Deli Point",
+        "type": "convenience",
+        "brand": "",
+        "id": 56
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9280206,
+          40.7384076
+        ]
+      },
+      "properties": {
+        "name": "Rainbow Deli & Grocery",
+        "type": "convenience",
+        "brand": "",
+        "id": 57
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9243445,
+          40.7397341
+        ]
+      },
+      "properties": {
+        "name": "Deli-ght Deli Grocery",
+        "type": "convenience",
+        "brand": "",
+        "id": 58
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9338362,
+          40.7544581
+        ]
+      },
+      "properties": {
+        "name": "20/20 Convenience Store",
+        "type": "convenience",
+        "brand": "",
+        "id": 59
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9413164,
+          40.7554209
+        ]
+      },
+      "properties": {
+        "name": "Real Gourmet Deli",
+        "type": "convenience",
+        "brand": "",
+        "id": 60
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9626344,
+          40.7583876
+        ]
+      },
+      "properties": {
+        "name": "Dawn to Dusk Convenience & Smoke Shop",
+        "type": "convenience",
+        "brand": "",
+        "id": 61
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9498048,
+          40.7441966
+        ]
+      },
+      "properties": {
+        "name": "Millie’s Deli",
+        "type": "convenience",
+        "brand": "",
+        "id": 62
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9563744,
+          40.7478368
+        ]
+      },
+      "properties": {
+        "name": "Prestige Marketplace",
+        "type": "convenience",
+        "brand": "",
+        "id": 63
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.942996,
+          40.7481843
+        ]
+      },
+      "properties": {
+        "name": "Foodcellar Market",
+        "type": "supermarket",
+        "brand": "",
+        "id": 64
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9526358,
+          40.7427863
+        ]
+      },
+      "properties": {
+        "name": "Slovak Czech Varieties",
+        "type": "convenience",
+        "brand": "",
+        "id": 65
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9623427,
+          40.7587979
+        ]
+      },
+      "properties": {
+        "name": "Smoke Plus",
+        "type": "convenience",
+        "brand": "",
+        "id": 66
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9633889,
+          40.7579561
+        ]
+      },
+      "properties": {
+        "name": "Morton Williams",
+        "type": "supermarket",
+        "brand": "Morton Williams",
+        "id": 67
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9450908,
+          40.7555471
+        ]
+      },
+      "properties": {
+        "name": "Fine Fare",
+        "type": "supermarket",
+        "brand": "",
+        "id": 68
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9218557,
+          40.7431468
+        ]
+      },
+      "properties": {
+        "name": "7-Eleven",
+        "type": "convenience",
+        "brand": "7-Eleven",
+        "id": 69
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.924469,
+          40.7435193
+        ]
+      },
+      "properties": {
+        "name": "New Castle Deli Grill",
+        "type": "convenience",
+        "brand": "",
+        "id": 70
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9241307,
+          40.7434967
+        ]
+      },
+      "properties": {
+        "name": "Ali NY Convenience II",
+        "type": "convenience",
+        "brand": "",
+        "id": 71
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9295963,
+          40.7563687
+        ]
+      },
+      "properties": {
+        "name": "36 Grocery Store",
+        "type": "convenience",
+        "brand": "",
+        "id": 72
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9398097,
+          40.7500318
+        ]
+      },
+      "properties": {
+        "name": "Plaza Express",
+        "type": "convenience",
+        "brand": "",
+        "id": 73
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9374685,
+          40.7340405
+        ]
+      },
+      "properties": {
+        "name": "Grocery Store",
+        "type": "convenience",
+        "brand": "",
+        "id": 74
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9381271,
+          40.7534699
+        ]
+      },
+      "properties": {
+        "name": "Jamamu Grocery",
+        "type": "convenience",
+        "brand": "",
+        "id": 75
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9425237,
+          40.7560619
+        ]
+      },
+      "properties": {
+        "name": "12th St. Gourmet Deli Inc.",
+        "type": "convenience",
+        "brand": "",
+        "id": 76
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9448759,
+          40.757361
+        ]
+      },
+      "properties": {
+        "name": "My Neighbors Grocery",
+        "type": "convenience",
+        "brand": "",
+        "id": 77
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.945483,
+          40.7457103
+        ]
+      },
+      "properties": {
+        "name": "Jackson Gourmet Deli",
+        "type": "grocery",
+        "brand": "",
+        "id": 78
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9402935,
+          40.7511226
+        ]
+      },
+      "properties": {
+        "name": "Gormet Market",
+        "type": "supermarket",
+        "brand": "",
+        "id": 79
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9405595,
+          40.7503946
+        ]
+      },
+      "properties": {
+        "name": "Plaza Market",
+        "type": "convenience",
+        "brand": "",
+        "id": 80
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9592699,
+          40.7360448
+        ]
+      },
+      "properties": {
+        "name": "Prestige Organic Market",
+        "type": "supermarket",
+        "brand": "",
+        "id": 81
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9588787,
+          40.7362244
+        ]
+      },
+      "properties": {
+        "name": "Riverside Market",
+        "type": "supermarket",
+        "brand": "",
+        "id": 82
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9556033,
+          40.7371469
+        ]
+      },
+      "properties": {
+        "name": "Lincoln Market",
+        "type": "supermarket",
+        "brand": "",
+        "id": 83
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9415204,
+          40.7472617
+        ]
+      },
+      "properties": {
+        "name": "Pom's Gourmet Market",
+        "type": "convenience",
+        "brand": "",
+        "id": 84
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9459681,
+          40.7458731
+        ]
+      },
+      "properties": {
+        "name": "Trader Joe's",
+        "type": "supermarket",
+        "brand": "Trader Joe's",
+        "id": 85
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9402655,
+          40.7502568
+        ]
+      },
+      "properties": {
+        "name": "Green Valley",
+        "type": "convenience",
+        "brand": "",
+        "id": 86
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9613341,
+          40.7596586
+        ]
+      },
+      "properties": {
+        "name": "Trader Joe's",
+        "type": "supermarket",
+        "brand": "Trader Joe's",
+        "id": 87
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9579297,
+          40.7328298
+        ]
+      },
+      "properties": {
+        "name": "Franklin Corner Cafe",
+        "type": "convenience",
+        "brand": "",
+        "id": 88
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.938124,
+          40.7490721
+        ]
+      },
+      "properties": {
+        "name": "City Acres Market",
+        "type": "supermarket",
+        "brand": "City Acres Market",
+        "id": 89
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9210465,
+          40.7393516
+        ]
+      },
+      "properties": {
+        "name": "Mars Deli",
+        "type": "convenience",
+        "brand": "",
+        "id": 90
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9594913,
+          40.7319645
+        ]
+      },
+      "properties": {
+        "name": "Mon Amour Grill",
+        "type": "convenience",
+        "brand": "",
+        "id": 91
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9597883,
+          40.7319729
+        ]
+      },
+      "properties": {
+        "name": "Jubilee Marketplace",
+        "type": "supermarket",
+        "brand": "",
+        "id": 92
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9577837,
+          40.7300909
+        ]
+      },
+      "properties": {
+        "name": "Azure Gourmet",
+        "type": "convenience",
+        "brand": "",
+        "id": 93
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9583571,
+          40.7335751
+        ]
+      },
+      "properties": {
+        "name": "Greenpoint Convenience",
+        "type": "convenience",
+        "brand": "",
+        "id": 94
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9451695,
+          40.7478313
+        ]
+      },
+      "properties": {
+        "name": "Bonjour Food Market",
+        "type": "convenience",
+        "brand": "",
+        "id": 95
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9453359,
+          40.7478732
+        ]
+      },
+      "properties": {
+        "name": "Ai Mart",
+        "type": "convenience",
+        "brand": "",
+        "id": 96
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9297461,
+          40.7522816
+        ]
+      },
+      "properties": {
+        "name": "34th Street Grab-N-Go",
+        "type": "convenience",
+        "brand": "",
+        "id": 97
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.96298,
+          40.7585445
+        ]
+      },
+      "properties": {
+        "name": "Midtown Grocery",
+        "type": "convenience",
+        "brand": "",
+        "id": 98
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9374694,
+          40.7499295
+        ]
+      },
+      "properties": {
+        "name": "Hudson Food Market",
+        "type": "convenience",
+        "brand": "",
+        "id": 99
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9296309,
+          40.7570539
+        ]
+      },
+      "properties": {
+        "name": "MC Deli Grocery",
+        "type": "convenience",
+        "brand": "",
+        "id": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9611699,
+          40.7599524
+        ]
+      },
+      "properties": {
+        "name": "Trader Joe's",
+        "type": "supermarket",
+        "brand": "Trader Joe's",
+        "id": 101
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.963167,
+          40.7576592
+        ]
+      },
+      "properties": {
+        "name": "56th Convenience",
+        "type": "convenience",
+        "brand": "",
+        "id": 102
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9403956,
+          40.7503192
+        ]
+      },
+      "properties": {
+        "name": "Green Valley",
+        "type": "convenience",
+        "brand": "",
+        "id": 103
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9550471,
+          40.7339061
+        ]
+      },
+      "properties": {
+        "name": "Greenpoint Natural Market",
+        "type": "convenience",
+        "brand": "",
+        "id": 104
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9624652,
+          40.759723
+        ]
+      },
+      "properties": {
+        "name": "East City Convenience",
+        "type": "convenience",
+        "brand": "",
+        "id": 105
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9216161,
+          40.7560014
+        ]
+      },
+      "properties": {
+        "name": "A & N Deli Grocery",
+        "type": "convenience",
+        "brand": "",
+        "id": 106
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9332986,
+          40.7530154
+        ]
+      },
+      "properties": {
+        "name": "39 Candy & Beverages",
+        "type": "convenience",
+        "brand": "",
+        "id": 107
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9270928,
+          40.7554698
+        ]
+      },
+      "properties": {
+        "name": "Vape & Snacks",
+        "type": "convenience",
+        "brand": "",
+        "id": 108
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9338102,
+          40.7513368
+        ]
+      },
+      "properties": {
+        "name": "Apple's Gourmet Deli",
+        "type": "convenience",
+        "brand": "",
+        "id": 109
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.933761,
+          40.7459437
+        ]
+      },
+      "properties": {
+        "name": "Atlantis Market",
+        "type": "convenience",
+        "brand": "",
+        "id": 110
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9236898,
+          40.740273
+        ]
+      },
+      "properties": {
+        "name": "Yogi Convenience",
+        "type": "convenience",
+        "brand": "",
+        "id": 111
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9397139,
+          40.7500214
+        ]
+      },
+      "properties": {
+        "name": "Grab & Go",
+        "type": "convenience",
+        "brand": "",
+        "id": 112
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9314008,
+          40.7453043
+        ]
+      },
+      "properties": {
+        "name": "Dainobu",
+        "type": "supermarket",
+        "brand": "",
+        "id": 113
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9368858,
+          40.7501783
+        ]
+      },
+      "properties": {
+        "name": "Grocery Store",
+        "type": "convenience",
+        "brand": "",
+        "id": 114
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9552563,
+          40.7423363
+        ]
+      },
+      "properties": {
+        "name": "Mogmog Japanese Market",
+        "type": "supermarket",
+        "brand": "",
+        "id": 115
+      }
+    }
+  ]
+}

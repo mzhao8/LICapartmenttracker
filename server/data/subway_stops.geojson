@@ -1,0 +1,328 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9569751,
+          40.7415095
+        ]
+      },
+      "properties": {
+        "name": "Long Island City",
+        "railway": "station",
+        "network": "LIRR",
+        "operator": "Long Island Railroad",
+        "id": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9454525,
+          40.7464555
+        ]
+      },
+      "properties": {
+        "name": "Court Square",
+        "railway": "station",
+        "network": "NYC Subway",
+        "operator": "New York City Transit Authority",
+        "id": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9312304,
+          40.7446199
+        ]
+      },
+      "properties": {
+        "name": "33rd Street–Rawson Street",
+        "railway": "station",
+        "network": "NYC Subway",
+        "operator": "New York City Transit Authority",
+        "id": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9244296,
+          40.7438431
+        ]
+      },
+      "properties": {
+        "name": "40th Street–Lowery Street",
+        "railway": "station",
+        "network": "NYC Subway",
+        "operator": "New York City Transit Authority",
+        "id": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.949724,
+          40.744065
+        ]
+      },
+      "properties": {
+        "name": "21st Street",
+        "railway": "station",
+        "network": "NYC Subway",
+        "operator": "New York City Transit Authority",
+        "id": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9475584,
+          40.7420527
+        ]
+      },
+      "properties": {
+        "name": "Hunterspoint Avenue",
+        "railway": "station",
+        "network": "LIRR",
+        "operator": "",
+        "id": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.954449,
+          40.731352
+        ]
+      },
+      "properties": {
+        "name": "Greenpoint Avenue",
+        "railway": "station",
+        "network": "NYC Subway",
+        "operator": "New York City Transit Authority",
+        "id": 6
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.95326,
+          40.7591449
+        ]
+      },
+      "properties": {
+        "name": "Roosevelt Island",
+        "railway": "station",
+        "network": "NYC Subway",
+        "operator": "New York City Transit Authority",
+        "id": 7
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9201758,
+          40.7575068
+        ]
+      },
+      "properties": {
+        "name": "Steinway Street",
+        "railway": "station",
+        "network": "NYC Subway",
+        "operator": "New York City Transit Authority",
+        "id": 8
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.943832,
+          40.746554
+        ]
+      },
+      "properties": {
+        "name": "Court Square",
+        "railway": "station",
+        "network": "NYC Subway",
+        "operator": "New York City Transit Authority",
+        "id": 9
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.942836,
+          40.7542029
+        ]
+      },
+      "properties": {
+        "name": "21st Street–Queensbridge",
+        "railway": "station",
+        "network": "NYC Subway",
+        "operator": "New York City Transit Authority",
+        "id": 10
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9540014,
+          40.7426919
+        ]
+      },
+      "properties": {
+        "name": "Vernon Boulevard–Jackson Avenue",
+        "railway": "station",
+        "network": "NYC Subway",
+        "operator": "New York City Transit Authority",
+        "id": 11
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.928282,
+          40.7520898
+        ]
+      },
+      "properties": {
+        "name": "36th Street",
+        "railway": "station",
+        "network": "NYC Subway",
+        "operator": "New York City Transit Authority",
+        "id": 12
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9298155,
+          40.7565586
+        ]
+      },
+      "properties": {
+        "name": "36th Avenue",
+        "railway": "station",
+        "network": "NYC Subway",
+        "operator": "New York City Transit Authority",
+        "id": 13
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9329357,
+          40.7526866
+        ]
+      },
+      "properties": {
+        "name": "39th Avenue",
+        "railway": "station",
+        "network": "NYC Subway",
+        "operator": "New York City Transit Authority",
+        "id": 14
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9402599,
+          40.750607
+        ]
+      },
+      "properties": {
+        "name": "Queensboro Plaza",
+        "railway": "station",
+        "network": "NYC Subway",
+        "operator": "New York City Transit Authority",
+        "id": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9372155,
+          40.7491009
+        ]
+      },
+      "properties": {
+        "name": "Queens Plaza",
+        "railway": "station",
+        "network": "NYC Subway",
+        "operator": "New York City Transit Authority",
+        "id": 16
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9457377,
+          40.7478095
+        ]
+      },
+      "properties": {
+        "name": "Court Square–23rd Street",
+        "railway": "station",
+        "network": "NYC Subway",
+        "operator": "New York City Transit Authority",
+        "id": 17
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9481036,
+          40.7424147
+        ]
+      },
+      "properties": {
+        "name": "Hunters Point Avenue",
+        "railway": "station",
+        "network": "NYC Subway",
+        "operator": "New York City Transit Authority",
+        "id": 18
+      }
+    }
+  ]
+}

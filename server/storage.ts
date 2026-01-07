@@ -1,6 +1,13 @@
 import { type User, type InsertUser, type ConditionConfig, type HexCell, type Boundary, type GeoFeature } from "@shared/schema";
 import { randomUUID } from "crypto";
 import * as h3 from "h3-js";
+import * as fs from "fs";
+import * as path from "path";
+import { fileURLToPath } from "url";
+
+// ESM module path handling
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = path.dirname(__filename);
 
 // LIC boundary polygon (approximate)
 const LIC_BOUNDARY_COORDS = [
@@ -23,7 +30,7 @@ const boundaries: Boundary[] = [
   },
 ];
 
-// Cached data layers (simulated - in production would be fetched from APIs)
+// Cached data layers (loaded from real GeoJSON files)
 let cachedSubwayStops: GeoFeature[] = [];
 let cachedGroceryStores: GeoFeature[] = [];
 let cachedRailLines: GeoFeature[] = [];
@@ -33,97 +40,77 @@ let cachedTrees: GeoFeature[] = [];
 let cachedNoiseComplaints: GeoFeature[] = [];
 let cachedConstructionPermits: GeoFeature[] = [];
 
-// Initialize cached data with realistic LIC data
+// Load GeoJSON file
+function loadGeoJSON(filename: string): GeoFeature[] {
+  try {
+    const filePath = path.join(__dirname, 'data', filename);
+    if (fs.existsSync(filePath)) {
+      const content = fs.readFileSync(filePath, 'utf-8');
+      const data = JSON.parse(content);
+      console.log(`Loaded ${data.features?.length || 0} features from ${filename}`);
+      return data.features || [];
+    }
+  } catch (error) {
+    console.error(`Error loading ${filename}:`, error);
+  }
+  return [];
+}
+
+// Initialize cached data from GeoJSON files or generate mock data as fallback
 function initializeCachedData() {
-  // Subway stops in LIC (real approximate locations)
-  cachedSubwayStops = [
-    { type: 'Feature', geometry: { type: 'Point', coordinates: [-73.9425, 40.7477] }, properties: { name: 'Court Square', lines: ['7', 'E', 'M', 'G'] } },
-    { type: 'Feature', geometry: { type: 'Point', coordinates: [-73.9490, 40.7427] }, properties: { name: 'Hunters Point Ave', lines: ['7'] } },
-    { type: 'Feature', geometry: { type: 'Point', coordinates: [-73.9437, 40.7527] }, properties: { name: 'Queensboro Plaza', lines: ['7', 'N', 'W'] } },
-    { type: 'Feature', geometry: { type: 'Point', coordinates: [-73.9500, 40.7440] }, properties: { name: 'Vernon Blvd-Jackson Ave', lines: ['7'] } },
-    { type: 'Feature', geometry: { type: 'Point', coordinates: [-73.9361, 40.7510] }, properties: { name: 'Queens Plaza', lines: ['E', 'M', 'R'] } },
-    { type: 'Feature', geometry: { type: 'Point', coordinates: [-73.9327, 40.7447] }, properties: { name: '21st St-Queensbridge', lines: ['F'] } },
-    { type: 'Feature', geometry: { type: 'Point', coordinates: [-73.9580, 40.7385] }, properties: { name: 'Long Island City', lines: ['LIRR'] } },
-  ];
+  console.log('Loading GeoJSON data files...');
+  
+  // Load real data from GeoJSON files
+  cachedSubwayStops = loadGeoJSON('subway_stops.geojson');
+  cachedGroceryStores = loadGeoJSON('grocery_stores.geojson');
+  cachedRailLines = loadGeoJSON('rail_lines.geojson');
+  cachedMajorRoads = loadGeoJSON('major_roads.geojson');
+  
+  // Fallback to mock data if files don't exist or are empty
+  if (cachedSubwayStops.length === 0) {
+    console.log('Using mock subway stops');
+    cachedSubwayStops = [
+      { type: 'Feature', geometry: { type: 'Point', coordinates: [-73.9425, 40.7477] }, properties: { name: 'Court Square', lines: ['7', 'E', 'M', 'G'] } },
+      { type: 'Feature', geometry: { type: 'Point', coordinates: [-73.9490, 40.7427] }, properties: { name: 'Hunters Point Ave', lines: ['7'] } },
+      { type: 'Feature', geometry: { type: 'Point', coordinates: [-73.9437, 40.7527] }, properties: { name: 'Queensboro Plaza', lines: ['7', 'N', 'W'] } },
+      { type: 'Feature', geometry: { type: 'Point', coordinates: [-73.9500, 40.7440] }, properties: { name: 'Vernon Blvd-Jackson Ave', lines: ['7'] } },
+      { type: 'Feature', geometry: { type: 'Point', coordinates: [-73.9361, 40.7510] }, properties: { name: 'Queens Plaza', lines: ['E', 'M', 'R'] } },
+      { type: 'Feature', geometry: { type: 'Point', coordinates: [-73.9327, 40.7447] }, properties: { name: '21st St-Queensbridge', lines: ['F'] } },
+    ];
+  }
 
-  // Grocery stores in LIC (simulated realistic locations)
-  cachedGroceryStores = [
-    { type: 'Feature', geometry: { type: 'Point', coordinates: [-73.9442, 40.7460] }, properties: { name: 'Food Cellar & Co', type: 'supermarket' } },
-    { type: 'Feature', geometry: { type: 'Point', coordinates: [-73.9380, 40.7505] }, properties: { name: 'Stop & Shop', type: 'supermarket' } },
-    { type: 'Feature', geometry: { type: 'Point', coordinates: [-73.9485, 40.7420] }, properties: { name: 'Foodtown', type: 'supermarket' } },
-    { type: 'Feature', geometry: { type: 'Point', coordinates: [-73.9360, 40.7480] }, properties: { name: 'Trade Fair', type: 'supermarket' } },
-    { type: 'Feature', geometry: { type: 'Point', coordinates: [-73.9410, 40.7530] }, properties: { name: 'Key Food', type: 'supermarket' } },
-    { type: 'Feature', geometry: { type: 'Point', coordinates: [-73.9520, 40.7390] }, properties: { name: 'C-Town', type: 'grocery' } },
-    { type: 'Feature', geometry: { type: 'Point', coordinates: [-73.9295, 40.7455] }, properties: { name: 'Best Market', type: 'supermarket' } },
-  ];
+  if (cachedGroceryStores.length === 0) {
+    console.log('Using mock grocery stores');
+    cachedGroceryStores = [
+      { type: 'Feature', geometry: { type: 'Point', coordinates: [-73.9442, 40.7460] }, properties: { name: 'Food Cellar & Co', type: 'supermarket' } },
+      { type: 'Feature', geometry: { type: 'Point', coordinates: [-73.9380, 40.7505] }, properties: { name: 'Stop & Shop', type: 'supermarket' } },
+      { type: 'Feature', geometry: { type: 'Point', coordinates: [-73.9485, 40.7420] }, properties: { name: 'Foodtown', type: 'supermarket' } },
+    ];
+  }
 
-  // Rail lines (7 train elevated line path)
-  cachedRailLines = [
-    {
-      type: 'Feature',
-      geometry: {
-        type: 'LineString',
-        coordinates: [
-          [-73.9580, 40.7385],
-          [-73.9500, 40.7440],
-          [-73.9490, 40.7427],
-          [-73.9437, 40.7527],
-          [-73.9380, 40.7545],
-        ]
+  if (cachedRailLines.length === 0) {
+    console.log('Using mock rail lines');
+    cachedRailLines = [
+      {
+        type: 'Feature',
+        geometry: {
+          type: 'LineString',
+          coordinates: [[-73.9580, 40.7385], [-73.9500, 40.7440], [-73.9437, 40.7527], [-73.9380, 40.7545]]
+        },
+        properties: { line: '7', type: 'subway' }
       },
-      properties: { line: '7', type: 'subway' }
-    },
-  ];
+    ];
+  }
 
-  // Major roads
-  cachedMajorRoads = [
-    {
-      type: 'Feature',
-      geometry: {
-        type: 'LineString',
-        coordinates: [
-          [-73.9580, 40.7350],
-          [-73.9580, 40.7550],
-        ]
-      },
-      properties: { name: 'Vernon Boulevard', type: 'primary' }
-    },
-    {
-      type: 'Feature',
-      geometry: {
-        type: 'LineString',
-        coordinates: [
-          [-73.9450, 40.7350],
-          [-73.9450, 40.7550],
-        ]
-      },
-      properties: { name: 'Jackson Avenue', type: 'primary' }
-    },
-    {
-      type: 'Feature',
-      geometry: {
-        type: 'LineString',
-        coordinates: [
-          [-73.9350, 40.7350],
-          [-73.9350, 40.7550],
-        ]
-      },
-      properties: { name: '21st Street', type: 'secondary' }
-    },
-    {
-      type: 'Feature',
-      geometry: {
-        type: 'LineString',
-        coordinates: [
-          [-73.9600, 40.7500],
-          [-73.9250, 40.7500],
-        ]
-      },
-      properties: { name: 'Queens Boulevard', type: 'primary' }
-    },
-  ];
+  if (cachedMajorRoads.length === 0) {
+    console.log('Using mock roads');
+    cachedMajorRoads = [
+      { type: 'Feature', geometry: { type: 'LineString', coordinates: [[-73.9580, 40.7350], [-73.9580, 40.7550]] }, properties: { name: 'Vernon Boulevard', highway: 'primary' } },
+      { type: 'Feature', geometry: { type: 'LineString', coordinates: [[-73.9450, 40.7350], [-73.9450, 40.7550]] }, properties: { name: 'Jackson Avenue', highway: 'primary' } },
+    ];
+  }
 
-  // Flood zones (waterfront areas)
+  // Flood zones (waterfront areas) - still simulated as NYC Open Data for this is complex
   cachedFloodZones = [
     {
       type: 'Feature',
@@ -155,7 +142,7 @@ function initializeCachedData() {
     },
   ];
 
-  // Street trees (scattered throughout)
+  // Street trees (simulated - could fetch from NYC Open Data tree census)
   const treePositions: [number, number][] = [];
   for (let i = 0; i < 200; i++) {
     const lng = -73.96 + Math.random() * 0.035;
@@ -168,15 +155,13 @@ function initializeCachedData() {
     properties: { species: 'Various', id: i }
   }));
 
-  // Noise complaints (clustered near rail/roads)
+  // Noise complaints (simulated - could fetch from 311 API)
   const noisePositions: [number, number][] = [];
-  // Cluster near the 7 train
   for (let i = 0; i < 50; i++) {
     const lng = -73.948 + (Math.random() - 0.5) * 0.008;
     const lat = 40.745 + (Math.random() - 0.5) * 0.01;
     noisePositions.push([lng, lat]);
   }
-  // Some scattered complaints
   for (let i = 0; i < 30; i++) {
     const lng = -73.96 + Math.random() * 0.035;
     const lat = 40.735 + Math.random() * 0.02;
@@ -188,15 +173,13 @@ function initializeCachedData() {
     properties: { complaint_type: 'Noise - Residential', date: '2024-01-15', is_night: Math.random() > 0.6, id: i }
   }));
 
-  // Construction permits (clustered in development areas)
+  // Construction permits (simulated - could fetch from DOB API)
   const constructionPositions: [number, number][] = [];
-  // Court Square area (heavy development)
   for (let i = 0; i < 25; i++) {
     const lng = -73.945 + (Math.random() - 0.5) * 0.01;
     const lat = 40.747 + (Math.random() - 0.5) * 0.008;
     constructionPositions.push([lng, lat]);
   }
-  // Waterfront
   for (let i = 0; i < 15; i++) {
     const lng = -73.958 + (Math.random() - 0.5) * 0.006;
     const lat = 40.742 + (Math.random() - 0.5) * 0.012;
@@ -207,6 +190,8 @@ function initializeCachedData() {
     geometry: { type: 'Point', coordinates: coords },
     properties: { permit_type: Math.random() > 0.8 ? 'New Building' : 'Alteration', date: '2024-01-10', id: i }
   }));
+  
+  console.log('Data initialization complete');
 }
 
 // Initialize on module load
