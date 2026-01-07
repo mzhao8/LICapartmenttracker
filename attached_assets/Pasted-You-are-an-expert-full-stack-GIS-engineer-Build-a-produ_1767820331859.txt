@@ -1,0 +1,139 @@
+You are an expert full-stack GIS engineer. Build a production-quality webapp that generates and displays “ideal area” heatmaps for apartment hunting in Long Island City (LIC), NYC, based on configurable conditions. Use only free/public data sources and free libraries. Prioritize correctness, debuggability, and clear documentation.
+
+High-level requirements
+1) The app shows an interactive map of Long Island City with:
+   - A combined “Suitability Score” heatmap (0–100).
+   - Optional individual layer visualizations (noise, flood risk, construction intensity, etc.).
+   - A hex/grid overlay option so the user can inspect per-cell metrics (tooltips).
+2) All conditions must be configurable in the UI:
+   - Enable/disable each condition.
+   - Weight slider (0–5 or 0–10).
+   - Parameters per condition (radius, thresholds, time window, day/night weighting, etc.).
+   - Option to choose different aggregation resolution (hex size / H3 resolution).
+3) The user can define the analysis boundary:
+   - Default: a “Long Island City” boundary derived from NYC Neighborhood Tabulation Areas (NTAs).
+   - UI: boundary picker (NTA name search) + optional draw-your-own polygon tool.
+4) The app must run locally (one command) and be deployable.
+   - Provide Docker Compose for local dev (frontend + backend; include data cache volume).
+   - Include .env.example and clear setup steps.
+
+Architecture (choose practical defaults)
+- Frontend: Next.js (or Vite+React) + MapLibre GL (or Leaflet) + deck.gl for heatmap/hex rendering.
+- Backend: Python FastAPI (preferred) OR Node/Express; include a small data pipeline module.
+- Storage: local Postgres/PostGIS OR SQLite/DuckDB (choose what’s simplest while supporting spatial queries).
+- Spatial indexing: use H3 (preferred) or a regular grid; must be configurable.
+- Caching: cache all fetched datasets locally; do not hit APIs on every page load.
+- Provide a CLI/script: `./scripts/update_data` to refresh caches.
+
+Data sources to integrate (implement at least the “MVP layers” below)
+A) NYC Open Data via Socrata SODA/SoQL (use dataset IDs; fetch only what is needed within bbox/time window; page results):
+   - 311 service requests (use for Noise layer; filter complaint types related to noise; create a night-weighted variant).
+   - DOB Permit Issuance (construction intensity).
+   - Open HPD Violations (building/landlord risk proxy).
+   - NYC Stormwater Flood Maps polygons.
+   - NYCCAS Air Pollution Rasters (download files/attachments; ingest as raster or sample points).
+   - 2015 Street Tree Census (tree density).
+   - Rat Sightings (optional nuisance proxy).
+   - 2020 Neighborhood Tabulation Areas (NTA polygons) to select boundaries.
+B) MTA GTFS Static (download from MTA developer page) to get subway stop locations and lines; use for proximity-to-station features.
+C) OpenStreetMap Overpass API for amenities and linear features:
+   - groceries (shop=supermarket, shop=grocery),
+   - pharmacies (amenity=pharmacy),
+   - rail lines (railway=rail/subway),
+   - major roads (highway=motorway/trunk/primary),
+   - nightlife (amenity=bar, amenity=nightclub).
+D) Optional: SubwayData.NYC arrival-time data for reliability metrics (implement as a plug-in; if too heavy, stub with a placeholder and clear TODO).
+
+Core computation: “Suitability Score”
+- Create a grid of cells (H3 or regular), covering the boundary polygon.
+- For each cell centroid, compute metrics for enabled conditions.
+- Transform each metric into a normalized score in [0, 1] using a monotonic function (user-configurable where sensible).
+- Combine into a final score:
+  final = 100 * (Σ weight_i * score_i) / (Σ weight_i)
+- Provide sensible defaults tuned for LIC.
+
+Implement these layers (minimum viable product)
+1) Transit Access
+   - Metric: distance to nearest subway station (from GTFS stops).
+   - Optional extension: count of distinct lines reachable within a walking radius.
+   - Score: higher when closer; allow user to set “ideal max distance” and “hard cutoff”.
+2) Grocery / Errands Convenience
+   - Metric: distance to nearest grocery; optional count within radius.
+   - Score: higher when closer / more options.
+3) Noise Avoidance (proxy)
+   - Combine:
+     (a) distance to rail lines,
+     (b) distance to major roads,
+     (c) 311 noise complaint density (with night weighting).
+   - Score: higher when farther from rail/roads and lower complaint density.
+   - Allow toggles/weights within the noise subcomponents.
+4) Construction Disruption
+   - Metric: DOB permits count within radius, with heavier weights for new building/demolition types if fields allow.
+   - Score: higher when fewer permits nearby.
+5) Flood Risk
+   - Metric: intersects flood polygons (stormwater flood maps + coastal flood hazard layers when feasible).
+   - Score: 0 if inside high-risk polygon (configurable), otherwise scaled by distance to risk area.
+6) Air Quality (optional but recommended)
+   - Metric: sample NYCCAS raster value at centroid (e.g., NO2/PM2.5).
+   - Score: higher for cleaner air (lower pollutant).
+7) Greenness / Comfort
+   - Metric: tree density within radius (Street Tree Census points), and/or park proximity via OSM.
+   - Score: higher for more trees / closer parks.
+
+User interface requirements
+- Left sidebar “Conditions” panel:
+  - Each condition has:
+    - enable toggle,
+    - weight slider,
+    - parameter controls (radius meters, thresholds, date range for 311, night weighting multiplier, etc.).
+- A “Recompute” button and an “Auto-update” toggle (debounced).
+- Map layers control:
+  - toggle combined heatmap,
+  - toggle hex overlay,
+  - toggle each individual layer.
+- Tooltips:
+  - On hover/click hex, show all raw metrics + normalized scores + final score.
+- Presets:
+  - Provide at least 3 presets (e.g., Quiet-focused, Commute-focused, Balanced).
+- Export:
+  - Export scored grid as GeoJSON and CSV.
+
+Performance + reliability constraints
+- Must handle rate limits:
+  - implement caching, backoff, and incremental fetch.
+  - avoid fetching entire city if not required; filter by bbox + time window.
+- Computation should be reasonably fast:
+  - precompute spatial indexes (R-tree) for point datasets.
+  - for lines/polygons, preproject to a metric CRS for distance calculations.
+- All computations must be deterministic and reproducible from cached data.
+
+Implementation details
+- Provide a clear module breakdown:
+  - data_ingest/: fetchers for Socrata, Overpass, GTFS, (optional) SubwayData
+  - preprocess/: cleaning, filtering, indexing, raster sampling
+  - scoring/: metric computation + normalization + aggregation
+  - api/: endpoints (e.g., /boundaries, /layers, /compute, /export)
+  - web/: frontend
+- Add tests for:
+  - normalization functions,
+  - a small synthetic boundary producing expected score ordering.
+- Provide “known limitations” section:
+  - data bias (311 complaints vary by reporting behavior),
+  - noise is proxy-based,
+  - GTFS schedule ≠ real-time unless GTFS-RT used.
+
+Deliverables
+- A working repo with:
+  - Docker Compose,
+  - README with setup + screenshots,
+  - scripts to fetch/update data,
+  - the running webapp that defaults to LIC and produces a meaningful heatmap immediately.
+
+Start by:
+1) Selecting stack (Next.js + MapLibre + deck.gl; FastAPI + SQLite/DuckDB is fine).
+2) Implement boundary selection with NTA polygons and a default LIC boundary.
+3) Implement the scoring grid (H3) and 2 layers (Transit + Grocery) end-to-end.
+4) Incrementally add Noise, Construction, Flood, and Trees.
+5) Ensure all conditions are configurable and scores update correctly.
+
+Ask no follow-up questions unless absolutely necessary; make reasonable assumptions and document them.
